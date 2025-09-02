@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--white);
+}
+
+.btn-flex {
+  display: flex;
+}
+
+.start-game {
+  background: var(--primary);
+  padding-inline: 184.5px;
+  padding-block: 15px;
+}
